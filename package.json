@@ -1,0 +1,14 @@
+{
+  "name": "neon-elite-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "firebase-admin": "latest",
+    "pino": "latest",
+    "qrcode-terminal": "latest"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}
